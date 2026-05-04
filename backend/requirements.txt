@@ -1,0 +1,10 @@
+Django==3.2.25
+pymysql==1.0.3
+django-cors-headers==3.14.0
+numpy==1.21.6
+pandas==1.3.5
+scikit-learn>=0.24.0
+xgboost==1.6.2
+shap==0.41.0
+matplotlib==3.5.3
+joblib>=1.0.0
